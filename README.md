@@ -1,4 +1,4 @@
-## Hi there 👋
+Currently taking the CISCO junior cybersecurity course## Hi there 👋
 
 <!--
 **tnuke/tnuke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
